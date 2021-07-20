@@ -1,1 +1,27 @@
-Welcome to the EzTao wiki!
+# Welcome to the EzTao wiki!
+
+
+## Workflow for Adding New Features (or bug fixes)
+1. Checkout a new branch
+1. Start with the '00_template' notebook in the dev folder; must add the current commit hash
+1. Develop within the notebook (if possible)
+1. Update the code base with the new feature
+1. Add/Update tests (if needed)
+1. Add/Update documentation (if needed)
+1. Run tests locally to make sure everything works
+1. Push branch to remote and create a new pull request
+1. Merge
+
+
+## Workflow for new release
+1. Checkout a new branch (name it with the new version number)
+1. Update the 'pyproject.toml' to the new version number
+1. Update changelog
+1. Update 'docs/requirement.txt' and 'environment.yml' (for mybinder)
+1. Push branch to remote and create a new pull request
+1. Merge
+1. Update mybinder link in readme
+1. Add/push version tag
+1. Create a new release
+1. Click the mybinder link to build image
+
