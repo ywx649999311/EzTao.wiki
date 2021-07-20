@@ -21,7 +21,9 @@
 1. Push branch to remote and create a new pull request
 1. Merge
 1. Update mybinder link in readme
-1. Add/push version tag
+1. Add/push version tag 
+`git tag v123` &
+`git push origin v123`
 1. Create a new release
 1. Click the mybinder link to build image
 
