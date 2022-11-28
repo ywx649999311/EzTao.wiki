@@ -1,5 +1,14 @@
 # Welcome to the EzTao wiki!
 
+## Fresh Setup for Poetry
+1. Install Poetry
+2. Config poetry to create virtual env in project folder with:
+> ```bash
+> poetry config virtualenvs.in-project true
+> ```
+3. Remove existing `poetry.lock` file
+4. Re-install everything with `poetry install`; note that this command will automatically creating a new virtual env matching the python version in the toml file.
+
 
 ## Workflow for Adding New Features (or bug fixes)
 1. Checkout a new branch
