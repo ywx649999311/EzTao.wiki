@@ -19,6 +19,9 @@
 1. Add/Update tests (if needed)
 1. Add/Update documentation (if needed)
 1. Run tests locally to make sure everything works
+> ```bash
+> python -m pytest
+> ```
 1. Push branch to remote and create a new pull request
 1. Merge
 
