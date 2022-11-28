@@ -1,6 +1,7 @@
 # Welcome to the EzTao wiki!
 
 ## Fresh Setup for Poetry
+1. Create a new mamba env with a specific python version (e.g., 3.8) and activate
 1. Install Poetry
 2. Config poetry to create virtual env in project folder with:
 > ```bash
