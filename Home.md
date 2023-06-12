@@ -27,7 +27,7 @@
 
 
 ## Workflow for new release
-1. Checkout a new branch (name it with the new version number)
+1. Checkout a new branch (name it with the new version number, no dot)
 1. Update the 'pyproject.toml' to the new version number
 1. Update changelog
 1. Update 'docs/requirement.txt' and 'environment.yml' (for mybinder)
@@ -35,8 +35,8 @@
 1. Merge
 1. Update mybinder link in readme
 1. Add/push version tag 
-`git tag v123` &
-`git push origin v123`
+`git tag v1.2.3` &
+`git push origin v1.2.3`
 1. Create a new release
 1. Click the mybinder link to build image
 
