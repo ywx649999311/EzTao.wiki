@@ -10,6 +10,8 @@
 3. Remove existing `poetry.lock` file
 4. Re-install everything with `poetry install`; note that this command will automatically creating a new virtual env matching the python version in the toml file.
 
+>>**Warning:** If you are using pythons installed with conda and your base python version is different from the designated python version used above, you need to deactivate the conda virtual environment before running `poetry install`. This is to make sure that poetry will install everything in a new and isolated virtual env. 
+
 
 ## Workflow for Adding New Features (or bug fixes)
 1. Checkout a new branch
@@ -20,11 +22,12 @@
 1. Add/Update documentation (if needed)
 1. Run tests locally to make sure everything works
 > ```bash
-> python -m pytest
+> poetry run nox
 > ```
 1. Push branch to remote and create a new pull request
 1. Merge
 
+>>**Note:** If you use conda to manage multiple versions of python, the path to the python executable may not be included in the `$PATH` env variable, so `nox` will complain about not able find the interpreter for the specific python versions. One solution is creating soft links in `~/.local/bin` pointing to the corresponding conda python executables.  
 
 ## Workflow for new release
 1. Checkout a new branch (name it with the new version number, no dot)
